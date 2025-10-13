@@ -1,0 +1,73 @@
+body {
+  flex-grow: 1;
+  text-align: center;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.top {
+  display: flex;
+}
+
+.white {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 52px;
+}
+
+.grey {
+  background-color: grey;
+  display: flex;
+}
+
+.carsrow {
+  justify-content: center;
+  align-items: center;
+}
+
+.redbmw {
+  flex-wrap: wrap;
+}
+
+.whitebmw {
+  flex-wrap: wrap;
+}
+
+.RAM {
+  flex-wrap: wrap;
+}
+
+.dodge {
+  flex-wrap: wrap;
+}
+
+.text1 {
+  max-width: 200px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.foot {
+  font-style: bold;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+  font-style: bold;
+}
